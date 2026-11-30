@@ -28,7 +28,7 @@
 | **Unidade curricular** | Algoritmos e Programação — UnDB 2026.2 |
 | **Professor** | Rondineli Seba Salomão |
 | **App-base do meu CRUD** | _Sistema de gerenciamento de controle remoto de TV_ |
-| **Link do meu repositório** | _[https://github.com/…](https://github.com/ericllopes/ProjetosCrud/tree/main)_ |
+| **Link do meu repositório** | [ProjetosCrud — GitHub](https://github.com/ericllopes/ProjetosCrud) |
 | **Dupla de revisão (Campo 05)** | _Gabriel Gusmão Serra_ |
 | **Função neste ciclo** | _Autor do meu CRUD_|
 
@@ -390,43 +390,44 @@ _
 ### 🧩 CAMPO 03 — Execução e desvios
 *AV Qualis — Grupo 2 | Sábado 21/11, 23h59*
 
+*Preenchimento retrospectivo em 30/11/2026. As respostas abaixo se limitam às decisões que aparecem nas conversas e no código disponível.*
+
 **3a. O que descobri que mudou minha compreensão do problema (mínimo 2 achados, com objeto de conhecimento associado):**
-1. _…_ — *Objeto de conhecimento:* _…_
-2. _…_ — *Objeto de conhecimento:* _…_
-3. _…_ *(opcional)*
+1. _Uma estrutura formada apenas por variáveis individuais não é adequada para administrar uma quantidade variável de controles; uma lista permite armazenar vários registros e percorrê-los._ — *Objeto de conhecimento:* listas e iteração.
+2. _Cada controle pode ser representado por um dicionário, reunindo seus atributos em pares de chave e valor, enquanto a lista reúne todos os controles._ — *Objeto de conhecimento:* dicionários e estruturas de dados compostas.
 
 **3b. Desvio em relação ao Campo 02 (ao menos 1 — causa técnica):**
-- **Desvio:** _…_
-- **Causa técnica:** _…_
+- **Desvio:** _A primeira implementação trabalhava com informações de um único controle. Na refatoração, a estrutura foi alterada para permitir vários controles, mas o código atual ainda não utiliza identificadores únicos._
+- **Causa técnica:** _O modelo inicial utilizava variáveis isoladas; a nova versão passou a armazenar dicionários em uma lista e seleciona os registros por índice._
 
 **3c. Decisão de ajuste (ao menos 1) com justificativa e fonte:**
-- **Decisão:** _…_
-- **Fonte:** _…_
+- **Decisão:** _Utilizar uma lista de dicionários para cadastrar, listar, atualizar, excluir e operar vários controles remotos._
+- **Fonte:** _[Documentação oficial do Python — estruturas de dados](https://docs.python.org/pt-br/3/tutorial/datastructures.html)._
 
-**Objeto de conhecimento mobilizado nesta decisão:** _…_
+**Objeto de conhecimento mobilizado nesta decisão:** _Listas, dicionários, operações de coleção, iteração e acesso por índice._
 
 ### 🧩 CAMPO 04 — Interação com IA
 *AV Qualis — Grupo 2 | Sábado 21/11, 23h59 | OBRIGATÓRIO*
 
-> **Obrigatório e avaliado. Print sem análise crítica = devolução imediata. Reproduzir a IA sem questionamento = reprovado.**
+> **Registro retrospectivo da interação de 26/11/2026.** A transcrição abaixo usa a solicitação registrada na conversa; confirmar se o professor exige também captura de tela da interação.
 
-**4a. Ferramenta:** _…_  **Data:** _DD/MM/AAAA_
+**4a. Ferramenta:** _ChatGPT (OpenAI)_  **Data:** _26/11/2026_
 
 **4b. Pergunta formulada (transcrita integralmente):**
 
-> _…_
+> _"refatoração do codigo adicionando listas e dicionarios, mas mantenha a estrutura padrao"_
 
 **4c. Resposta da IA (resumida em parágrafo):**
 
-> _…_
+> _A IA orientou a refatoração do CRUD para armazenar os controles em uma lista e representar cada controle por um dicionário com seus atributos. Também explicou como percorrer a lista para visualizar, atualizar e excluir registros, preservando o menu e a organização geral do programa._
 
 **4d. O que aceitei — com referência ao objeto de conhecimento do componente:**
 
-> _…_
+> _Aceitei a utilização de uma lista para armazenar vários controles e de dicionários para organizar os atributos de cada controle. Essa organização aparece no código atual por meio de `controles = []`, `controles.append(controle)` e do acesso às chaves `marca`, `tipo`, `volume`, `canal` e `ligado`. O conceito é compatível com a documentação oficial do Python sobre listas e dicionários._
 
 **4e. O que questionei ou descartei — com argumento técnico ou fonte:**
 
-> _…_
+> _Questionei a possibilidade de adicionar funções porque a orientação da atividade priorizava listas, dicionários e matrizes, permitindo funções apenas como possibilidade. Por isso, a implementação que está atualmente no repositório continua sem funções: a lógica permanece no laço principal e nos blocos `match case`. A modularização deve ser registrada como uma etapa ainda não concluída, e não como algo já implementado._
 
 ## 🟠 CICLO 05 — 09/09 — Condicionais aninhadas e operadores lógicos
 
@@ -481,13 +482,15 @@ _
 </details>
 
 #### Registro do Ciclo 07 — 07/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+*Preenchimento retrospectivo em 30/11/2026, com base no código e no histórico disponível do repositório.*
+
+1. **Desafio do ciclo (em 1 frase):** _Deixar de armazenar apenas um controle remoto em variáveis separadas e permitir o cadastro e o gerenciamento de vários controles._
+2. **O que implementei (commits / arquivos / links):** _Refatorei o CRUD para utilizar a lista `controles = []` e adicionar cada controle cadastrado com `append()`. A implementação está no arquivo `crud.py` e no commit [refatoração com listas e dicionários](https://github.com/ericllopes/ProjetosCrud/commit/ad678ccab39b23ae9a977a498b2c2449850c2a09)._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Listas, armazenamento de múltiplos elementos, método `append()`, laço `for` e acesso por índice._
+4. **Desvio ou erro encontrado + causa técnica:** _Na versão inicial, com variáveis individuais, a estrutura representava somente um controle por vez. A causa era a ausência de uma coleção para armazenar vários registros._
+5. **Decisão de ajuste + fonte:** _Utilizar uma lista para reunir os controles e percorrê-la na visualização, atualização, exclusão e seleção do controle. Fonte de consulta: [documentação oficial do Python — estruturas de dados](https://docs.python.org/pt-br/3/tutorial/datastructures.html)._
+6. **Feedback recebido e o que mudei:** _Não tenho registro confirmado de feedback específico de professor ou colega para este ciclo; não atribuo uma alteração a um feedback que não consigo confirmar._
+7. **Próximo passo:** _Organizar os dados de cada controle em dicionários, para acessar marca, tipo, volume, canal e estado por meio de chaves._
 
 ## 🟠 CICLO 08 — 14/10 — Busca/consulta e introdução a dicionários e matrizes
 
@@ -502,13 +505,15 @@ _
 </details>
 
 #### Registro do Ciclo 08 — 14/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+*Preenchimento retrospectivo em 30/11/2026, com base no código e no histórico disponível do repositório.*
+
+1. **Desafio do ciclo (em 1 frase):** _Organizar os atributos de cada controle remoto de forma que fosse possível consultar e alterar cada informação separadamente._
+2. **O que implementei (commits / arquivos / links):** _Cada controle passou a ser representado por um dicionário dentro da lista `controles`, com as chaves `marca`, `tipo`, `volume`, `canal` e `ligado`. O código utiliza essas chaves nas operações do CRUD e nas funções de uso do controle. Evidência: [arquivo crud.py](https://github.com/ericllopes/ProjetosCrud/blob/main/crud.py)._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Dicionários, pares chave-valor, acesso e atualização de valores por chave, listas de dicionários e índices._
+4. **Desvio ou erro encontrado + causa técnica:** _Foi necessário substituir o acesso baseado em variáveis individuais pelo acesso aos dados dentro de cada dicionário. No código atual, a seleção do controle é feita pela posição na lista; ainda não foi implementado um identificador único para cada registro._
+5. **Decisão de ajuste + fonte:** _Manter uma lista para agrupar os controles e um dicionário para representar os atributos de cada controle. Fonte: [documentação oficial do Python — estruturas de dados](https://docs.python.org/pt-br/3/tutorial/datastructures.html)._
+6. **Feedback recebido e o que mudei:** _Não há informação confirmada sobre feedback específico neste ciclo; este item precisa ser complementado caso tenha ocorrido uma devolutiva._
+7. **Próximo passo:** _Aprimorar a validação das entradas e avaliar a modularização do programa em funções._
 
 ---
 
@@ -620,13 +625,15 @@ _
 </details>
 
 #### Registro do Ciclo 10 — 28/10
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+*Preenchimento retrospectivo em 30/11/2026, com base no arquivo `crud.py` atualmente publicado.*
+
+1. **Desafio do ciclo (em 1 frase):** _Compreender como dividir o CRUD em funções menores, cada uma responsável por uma operação._
+2. **O que implementei (commits / arquivos / links):** _A modularização ainda não está presente na versão atual do repositório. O arquivo `crud.py` mantém o menu principal, as operações e o menu de uso dentro do fluxo principal do programa._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Definição e chamada de funções, parâmetros, retorno de valores, escopo de variáveis e separação de responsabilidades._
+4. **Desvio ou erro encontrado + causa técnica:** _A etapa de modularização não foi concluída no código publicado. Portanto, não é correto registrar funções como implementadas._
+5. **Decisão de ajuste + fonte:** _Planejar a separação das operações em funções, mantendo cada função com uma responsabilidade clara. Referência para estudo: documentação oficial do Python sobre definição de funções — https://docs.python.org/pt-br/3/tutorial/controlflow.html#defining-functions._
+6. **Feedback recebido e o que mudei:** _Não há feedback específico confirmado para este ciclo._
+7. **Próximo passo:** _Implementar e testar a modularização, verificando parâmetros, retornos e escopo das variáveis._
 
 ## 🔵 CICLO 11 — 04/11 — Recursividade
 
@@ -688,13 +695,15 @@ _
 </details>
 
 #### Registro do Ciclo 12 — 11/11
-1. **Desafio do ciclo (em 1 frase):** _…_
-2. **O que implementei (commits / arquivos / links):** _…_
-3. **Objeto(s) de conhecimento mobilizado(s):** _…_
-4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:** _…_
-6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** _…_
+*Preenchimento retrospectivo em 30/11/2026, com base no código e no histórico de commits disponível.*
+
+1. **Desafio do ciclo (em 1 frase):** _Melhorar a organização do CRUD e permitir o gerenciamento de vários controles remotos._
+2. **O que implementei (commits / arquivos / links):** _Refatorei o código com listas e dicionários, mantendo o menu e utilizando `match case` para selecionar as opções. O histórico registra a refatoração com listas e dicionários em [commit de 27/11](https://github.com/ericllopes/ProjetosCrud/commit/ad678ccab39b23ae9a977a498b2c2449850c2a09)._
+3. **Objeto(s) de conhecimento mobilizado(s):** _Estruturas de dados compostas (lista de dicionários), estruturas condicionais de seleção (`match case`), laços `while` e `for`, índices e operações de CRUD._
+4. **Desvio ou erro encontrado + causa técnica:** _Na versão inicial, o armazenamento em variáveis separadas limitava o sistema a um controle. Na versão atual, a lista permite vários registros. Ainda existem pontos a melhorar, como validação de entradas numéricas e uso de identificadores únicos._
+5. **Decisão de ajuste + fonte:** _Manter a estrutura de menu conhecida e substituir as variáveis individuais por uma lista de dicionários. A documentação oficial do Python fundamenta o uso de listas e dicionários; o histórico do Git registra a evolução do código._
+6. **Feedback recebido e o que mudei:** _Não há registro confirmado de feedback de professor ou colega associado a esta refatoração._
+7. **Próximo passo:** _Validar entradas, testar os limites de volume e canal e avaliar a modularização em funções, sem registrar como concluída uma etapa que ainda não aparece no código publicado._
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares (revisão nº 2)
 
@@ -744,35 +753,34 @@ _
 ### 🧩 CAMPO 07 — Evolução conceitual
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
 
-*Evidência rastreável de aprendizagem entre o início e o encerramento do ciclo AFP.*
+*Preenchimento retrospectivo em 30/11/2026. Este rascunho utiliza o Campo 01 e as evidências disponíveis no código e nas conversas; revise se representa fielmente o que você consegue explicar.*
 
 **7a. O que eu pensava no início do ciclo (com base no Campo 01 — registrar a hipótese inicial e os objetos de conhecimento que achava conhecer):**
 
-> _…_
+> _No início, eu já tinha noções de variáveis, laços de repetição e estruturas condicionais. Porém, tinha dificuldade com o funcionamento de `for i` e ainda não conhecia listas e dicionários. Minha principal preocupação era escolher um aplicativo-base e descobrir como transformar a ideia em um CRUD funcional. Eu acreditava que precisava aprender a organizar melhor os dados e estruturar as operações do sistema._
 
 **7b. O que aprendi — conceitos, princípios ou relações técnicas que não dominava no início e que agora consigo explicar com precisão (mínimo 3 objetos de conhecimento):**
 
 | OBJETO DE CONHECIMENTO | O QUE EU NÃO DOMINAVA | O QUE APRENDI E CONSIGO DEMONSTRAR | EVIDÊNCIA (campo do Logbook onde aparece) |
 |---|---|---|---|
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
-| _…_ | _…_ | _…_ | _…_ |
+| Listas e iteração | _Não sabia armazenar vários controles em uma estrutura única nem percorrer seus elementos._ | _Uma lista reúne vários registros; `append()` adiciona elementos e o laço `for` permite percorrê-los. No CRUD, a lista `controles` armazena os controles cadastrados._ | _Ciclos 07 e 12; arquivo `crud.py`._ |
+| Dicionários | _Não conhecia a organização de dados por chave e valor._ | _Cada controle é representado por um dicionário, e seus atributos são acessados por chaves como `marca`, `tipo`, `volume`, `canal` e `ligado`._ | _Ciclo 08; Campo 03; arquivo `crud.py`._ |
+| Operações de CRUD e seleção de registros | _Tinha dificuldade em transformar as ações de cadastrar, visualizar, atualizar e excluir em operações organizadas sobre vários registros._ | _As operações podem ser realizadas sobre elementos da lista: adicionar com `append()`, consultar percorrendo a lista, atualizar valores por chave e excluir com `pop()`. O menu usa `match case` para direcionar a opção escolhida._ | _Ciclo 12; arquivo `crud.py`._ |
 
 **7c. Conceitos que precisei corrigir ao longo do ciclo — onde eu estava equivocado e o que o corrigiu (Fechamento Teórico, pesquisa, Peer Review, arguição):**
 
-1. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
-2. **Equívoco:** _…_ — **Correção:** _…_
-   **O que corrigiu:** _…_
+1. **Equívoco:** _Acreditar que variáveis separadas seriam suficientes para guardar vários controles._ — **Correção:** _Utilizar uma lista para armazenar uma quantidade variável de controles._
+   **O que corrigiu:** _A refatoração do CRUD e a consulta à documentação de listas do Python._
+2. **Equívoco:** _Tratar os dados de cada controle como informações isoladas, sem uma estrutura que agrupasse seus atributos._ — **Correção:** _Representar cada controle por um dicionário com chaves e valores._
+   **O que corrigiu:** _A implementação da lista de dicionários e a consulta à documentação oficial do Python._
 
 **7d. Transferência — como este aprendizado se aplica a um contexto diferente do problema trabalhado (ao menos 1 exemplo concreto da área de formação):**
 
-> _…_
+> _Em um sistema de cadastro de alunos, por exemplo, uma lista poderia armazenar vários alunos e cada aluno poderia ser representado por um dicionário com nome, matrícula, curso e período. Assim, seria possível cadastrar, consultar, atualizar e excluir registros sem criar variáveis separadas para cada pessoa._
 
 **7e. Avaliação honesta do próprio percurso — o que ainda não domino e preciso aprofundar após este ciclo:**
 
-> _…_
-
+> _Ainda preciso praticar a validação de entradas para evitar erros quando o usuário digita texto em campos numéricos, compreender melhor o uso de identificadores únicos em vez de depender apenas de índices e modularizar o programa em funções. Também preciso ampliar meus testes para verificar entradas inválidas e os limites de volume e canal. A versão atual do repositório ainda não contém funções, então considero essa parte como um próximo passo, não como uma habilidade já demonstrada._
 ---
 
 # 🏁 DEFESA TÉCNICA — quarta 18/11
