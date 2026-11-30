@@ -27,10 +27,10 @@ def cadastrar_controle():
 def visualizar_controles():
     if len(controles) > 0:
 
-        print("\\n--- CONTROLES CADASTRADOS ---")
+        print("\n--- CONTROLES CADASTRADOS ---")
 
         for i in range(len(controles)):
-            print("\\nControle", i + 1)
+            print("\nControle", i + 1)
             print("Marca:", controles[i]["marca"])
             print("Tipo:", controles[i]["tipo"])
             print("Volume:", controles[i]["volume"])
@@ -46,12 +46,12 @@ def visualizar_controles():
 def selecionar_controle():
     if len(controles) > 0:
 
-        print("\\n--- CONTROLES CADASTRADOS ---")
+        print("\n--- CONTROLES CADASTRADOS ---")
 
         for i in range(len(controles)):
             print(i + 1, "-", controles[i]["marca"])
 
-        numero = int(input("\\nEscolha o controle: "))
+        numero = int(input("\nEscolha o controle: "))
 
         if numero >= 1 and numero <= len(controles):
             return numero - 1
@@ -96,7 +96,7 @@ def usar_controle():
 
         while True:
 
-            print("\\n===== FUNÇÕES DO CONTROLE =====")
+            print("\n===== FUNÇÕES DO CONTROLE =====")
             print("1 - Ligar/Desligar")
             print("2 - Aumentar volume")
             print("3 - Diminuir volume")
@@ -162,7 +162,7 @@ def usar_controle():
 
 while True:
 
-    print("\\n===== CONTROLE REMOTO =====")
+    print("\n===== CONTROLE REMOTO =====")
     print("1 - Cadastrar controle")
     print("2 - Ver controles")
     print("3 - Atualizar controle")
@@ -170,7 +170,7 @@ while True:
     print("5 - Usar controle")
     print("0 - Sair")
 
-    opcao = input("\\nEscolha uma ação: ")
+    opcao = input("\nEscolha uma ação: ")
 
     match opcao:
 
